@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prinesh | Python, AI and IT Portfolio</title>
+<style>
+:root{--bg:#0b1220;--card:#131d31;--line:#24324d;--text:#e6edf7;--muted:#9fb0c9;--a:#38bdf8;--b:#a78bfa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--a)}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.92);border-bottom:1px solid var(--line);display:flex;justify-content:center;flex-wrap:wrap;gap:22px;padding:14px}
+nav a{color:var(--text);text-decoration:none}
+nav a:hover{color:var(--a)}
+.wrap{max-width:900px;margin:auto;padding:0 18px}
+header{text-align:center;padding:80px 18px 60px;background:radial-gradient(circle at 20% 0,rgba(56,189,248,.22),transparent 55%),radial-gradient(circle at 80% 20%,rgba(167,139,250,.22),transparent 55%)}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 14px;color:var(--muted);font-size:.9rem}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);margin:18px 0 6px;line-height:1.15}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:620px;margin:12px auto 26px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;margin:5px;text-decoration:none;font-weight:600;border:1px solid var(--a)}
+.btn.main{background:var(--a);color:#06121f}
+section{padding:38px 0}
+h2{font-size:1.7rem;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--a)}
+.card h3{margin:0 0 8px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-size:.82rem;padding:3px 10px;border-radius:99px;background:#1d2b47;border:1px solid var(--line)}
+footer{text-align:center;padding:26px;border-top:1px solid var(--line);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <div class="badge">Open to entry-level Python, AI and IT roles</div>
+  <h1>Hi, I'm <span>Prinesh</span></h1>
+  <p class="lead">Computer Science graduate who builds AI-powered apps, with a strong interest in networking, cloud and cybersecurity.</p>
+  <a class="btn main" href="#projects">See my projects</a>
+  <a class="btn" href="#contact">Hire me</a>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I like turning ideas into working products. My projects range from a voice-capable Android assistant to a legal resource portal with AI chat. I am looking for a role where I can build, troubleshoot and keep learning.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Development</h3><div class="tags"><span>Python</span><span>HTML</span><span>AI API integration</span><span>Android (Termux)</span></div></div>
+      <div class="card"><h3>Infrastructure</h3><div class="tags"><span>Computer Hardware</span><span>Networking</span><span>TCP/IP</span><span>Cloud Computing</span></div></div>
+      <div class="card"><h3>Security</h3><div class="tags"><span>Cybersecurity Fundamentals</span></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>LexIndia AI</h3>
+        <p>Indian legal resource portal that brings RBI, SEBI, Indian Kanoon and other official sources into one app, with AI legal chat.</p>
+        <div class="tags"><span>HTML</span><span>Claude API</span><span>Legal-tech</span></div>
+      </article>
+      <article class="card">
+        <h3>Garuda</h3>
+        <p>AI assistant running on Android, successor to my earlier voice-activated assistant, Pallu.</p>
+        <div class="tags"><span>Python</span><span>Termux</span><span>Gemini API</span></div>
+      </article>
+      <article class="card">
+        <h3>HabitBloom</h3>
+        <p>Mobile-first habit tracker with streaks, analytics and a wellness journal design.</p>
+        <div class="tags"><span>Mobile-first</span><span>Analytics</span></div>
+      </article>
+      <article class="card">
+        <h3>FunLab</h3>
+        <p>Full-stack site of interactive mini-games, inspired by neal.fun.</p>
+        <div class="tags"><span>Full-stack</span><span>Web</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Work Together</h2>
+    <div class="card">
+      <p>I'd be glad to hear about openings, internships and projects.</p>
+      <!-- Replace the three links below with your real details -->
+      <a class="btn main" href="mailto:your.email@example.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
+      <a class="btn" href="https://github.com/your-username">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>Prinesh | Personal Portfolio</footer>
+</body>
+</html>
